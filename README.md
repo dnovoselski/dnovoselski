@@ -15,7 +15,15 @@ I document everything I build on my blog → **[blog.twis7.com](https://blog.twi
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white&style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
-![cert-manager](https://img.shields.io/badge/cert--manager-informational?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white&style=flat-square)
+![AWS ECS](https://img.shields.io/badge/AWS%20ECS-FF9900?logo=amazonecs&logoColor=white&style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white&style=flat-square)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?logo=amazonwebservices&logoColor=white&style=flat-square)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white&style=flat-square)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=flat-square)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white&style=flat-square)
+![Nagios](https://img.shields.io/badge/Nagios-231F20?logo=nagios&logoColor=white&style=flat-square)
 
 ---
 
