@@ -31,7 +31,7 @@ I document everything I build on my blog → **[blog.twis7.com](https://blog.twi
 
 | Project | Description | Blog Post |
 |---------|-------------|-----------|
-| [k8s-terraform](https://github.com/dnovoselski/k8s-terraform-demo) | Provision a Kubernetes Cluster in AWS| [Read →]([https://blog.twis7.com/index.php/2026/03/22/nextcloud-on-kubernetes-part-1/](https://github.com/dnovoselski/k8s-terraform-demo)) |
+| [k8s-terraform](https://github.com/dnovoselski/k8s-terraform-demo) | Provision a Kubernetes Cluster in AWS| [Read →](https://github.com/dnovoselski/k8s-terraform-demo) |
 | [k8s-bitwarden](https://github.com/dnovoselski/k8s-bitwarden) | 🔐 Self-hosted password manager with Helm | [Read →](https://blog.twis7.com/index.php/2026/03/21/deploy-bitwarden-on-kubernetes-with-helm/) |
 | [k8s-kimai](https://github.com/dnovoselski/k8s-kimai) | ⏱️ Time tracking platform on K8s | [Read →](https://blog.twis7.com/index.php/2026/03/19/kubernetes-based-deployment-of-the-kimai-time-tracking-platform/) |
 | [k8s-wordpress-multisite](https://github.com/dnovoselski/k8s-wordpress-multisite) | 📝 Multi-blog platform on Kubernetes | [Read →](https://blog.twis7.com/index.php/2026/03/17/building-a-multi-blogging-platform-with-wordpress-multisite-on-kubernetes/) |
